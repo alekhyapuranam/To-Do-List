@@ -1,4 +1,49 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+   background-image: url("background-image.jpg");
+   background-repeat: repeat;
+  
+   /*background-position: center;*/
+    
+    
+}
 .checkboxstyle{
     text-decoration-line: line-through;
     color: rgb(139, 135, 135);
+}
+.checkboxdesign{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-color: transparent;
+}
+.delete-button{
+    background-color: transparent;
+    border: none;
+    
+}
+.alignincss{
+    display: grid;
+    align-items: start;
+    grid-template-columns: 30px 150px 30px ;
+    column-gap: 5px;
+    
+}
+
+#item{
+    margin-bottom: 20px;
+    border-radius: 10px;
+    height: 30px;
+    background-color: transparent;
+}
+#butndesign{
+    height: 30px;
+    background-color: #97cba9;
+    border: none;
+    border-radius: 10px;
 }
